@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sistema 60 Minutos</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #0f1117;
+    color: #e6edf3;
+    overflow-x: hidden;
+}
+
+/* Background Glow */
+body::before {
+    content: "";
+    position: fixed;
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(0,255,200,0.15), transparent 70%);
+    top: -200px;
+    right: -200px;
+    z-index: -1;
+}
+
+body::after {
+    content: "";
+    position: fixed;
+    width: 500px;
+    height: 500px;
+    background: radial-gradient(circle, rgba(0,140,255,0.15), transparent 70%);
+    bottom: -200px;
+    left: -200px;
+    z-index: -1;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 80px 24px;
+}
+
+h1 {
+    font-size: 52px;
+    font-weight: 700;
+    letter-spacing: -1px;
+    line-height: 1.1;
+}
+
+h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+p {
+    color: #9da7b3;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+.hero {
+    text-align: center;
+    padding: 120px 20px 100px;
+}
+
+.hero h1 span {
+    background: linear-gradient(90deg, #00ffc3, #008cff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.subheadline {
+    max-width: 700px;
+    margin: 25px auto 40px;
+}
+
+.button-primary {
+    display: inline-block;
+    padding: 18px 40px;
+    border-radius: 50px;
+    background: linear-gradient(90deg, #00ffc3, #008cff);
+    color: #0f1117;
+    font-weight: 700;
+    text-decoration: none;
+    transition: 0.4s ease;
+    box-shadow: 0 0 25px rgba(0,255,200,0.3);
+}
+
+.button-primary:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0 40px rgba(0,255,200,0.5);
+}
+
+.section {
+    border-top: 1px solid rgba(255,255,255,0.05);
+}
+
+.grid {
+    display: grid;
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.grid-3 {
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+.card {
+    background: rgba(255,255,255,0.03);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.06);
+    padding: 30px;
+    border-radius: 16px;
+    transition: 0.4s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    border-color: rgba(0,255,200,0.4);
+}
+
+.card h3 {
+    font-size: 20px;
+    margin-bottom: 12px;
+    color: #ffffff;
+}
+
+.highlight {
+    background: linear-gradient(90deg, #00ffc3, #008cff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.transition-block {
+    text-align: center;
+    max-width: 800px;
+    margin: 80px auto 0;
+}
+
+@media (max-width: 768px) {
+    h1 {
+        font-size: 36px;
+    }
+
+    h2 {
+        font-size: 28px;
+    }
+
+    .container {
+        padding: 60px 20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="container">
+        <h1>Crie 7 dias de conteúdo em <span>1 hora</span></h1>
+
+        <p class="subheadline">
+            O <strong>Sistema 60 Minutos</strong> é um método estruturado que combina estratégia, organização e Inteligência Artificial para eliminar bloqueios criativos e produzir uma semana inteira de conteúdo em apenas 60 minutos reais.
+        </p>
+
+        <a href="#" class="button-primary">Comprar Agora</a>
+    </div>
+</section>
+
+<!-- PROBLEMA -->
+<section class="section">
+    <div class="container">
+        <h2>O verdadeiro gargalo não é criatividade. É ausência de sistema.</h2>
+
+        <div class="grid grid-3">
+            <div class="card">
+                <h3>Falta de Tempo</h3>
+                <p>
+                    Criar conteúdo diariamente exige horas que você não tem. 
+                    O processo atual é lento, improvisado e desgastante.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Falta de Ideias Estruturadas</h3>
+                <p>
+                    Você até tem conhecimento, mas não sabe como organizar em formatos estratégicos que gerem consistência e crescimento.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Inconsistência Crônica</h3>
+                <p>
+                    Publicar sem planejamento gera ciclos de empolgação e abandono. 
+                    Isso impede construção de autoridade e audiência.
+                </p>
+            </div>
+        </div>
+
+        <div class="transition-block">
+            <h2>Se você depende de inspiração, você está vulnerável.</h2>
+            <p>
+                O crescimento online exige método replicável. 
+                O Sistema 60 Minutos foi criado para transformar criação de conteúdo 
+                em um processo técnico, previsível e rápido.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- CONTINUA NA PRÓXIMA PARTE -->
+
+<!-- SOLUÇÃO - FORMATO LINHA ESTRUTURAL -->
+<section class="section">
+    <div class="container">
+        <h2 style="text-align:center; margin-bottom:80px;">
+            A arquitetura do Sistema 60 Minutos
+        </h2>
+
+        <div style="display:flex; flex-direction:column; gap:100px;">
+
+            <!-- BLOCO 1 -->
+            <div style="display:flex; flex-wrap:wrap; align-items:center; gap:40px;">
+                <div style="flex:1; min-width:280px;">
+                    <h3 class="highlight">01 — Base Estratégica</h3>
+                    <p>
+                        Definição de posicionamento, promessa central e linha editorial.
+                        Você cria conteúdo com direção clara.
+                        Nada é aleatório.
+                    </p>
+                </div>
+                <div style="flex:1; min-width:280px; border-left:3px solid #00ffc3; padding-left:30px;">
+                    <p>
+                        Essa etapa elimina ruído criativo.
+                        Antes de produzir, você organiza pensamento.
+                        Resultado: velocidade com coerência.
+                    </p>
+                </div>
+            </div>
+
+            <!-- BLOCO 2 -->
+            <div style="display:flex; flex-wrap:wrap-reverse; align-items:center; gap:40px;">
+                <div style="flex:1; min-width:280px; border-right:3px solid #008cff; padding-right:30px;">
+                    <p>
+                        Distribuição estratégica: 3 conteúdos de autoridade,
+                        2 de conexão e 2 de conversão.
+                    </p>
+                </div>
+                <div style="flex:1; min-width:280px;">
+                    <h3 class="highlight">02 — Matriz 3-2-2</h3>
+                    <p>
+                        Organização semanal pronta.
+                        Você para de improvisar e começa a operar.
+                    </p>
+                </div>
+            </div>
+
+            <!-- BLOCO 3 -->
+            <div style="display:flex; flex-wrap:wrap; align-items:center; gap:40px;">
+                <div style="flex:1; min-width:280px;">
+                    <h3 class="highlight">03 — Framework G.A.C.A.</h3>
+                    <p>
+                        Gancho. Autoridade. Conteúdo. Ação.
+                        Estrutura replicável para qualquer formato.
+                    </p>
+                </div>
+                <div style="flex:1; min-width:280px; border-left:3px solid #00ffc3; padding-left:30px;">
+                    <p>
+                        Você não escreve do zero.
+                        Você preenche uma arquitetura validada.
+                    </p>
+                </div>
+            </div>
+
+            <!-- BLOCO 4 -->
+            <div style="display:flex; flex-wrap:wrap-reverse; align-items:center; gap:40px;">
+                <div style="flex:1; min-width:280px; border-right:3px solid #008cff; padding-right:30px;">
+                    <p>
+                        Uma única ideia se transforma em três conteúdos.
+                        Multiplicação estratégica de produtividade.
+                    </p>
+                </div>
+                <div style="flex:1; min-width:280px;">
+                    <h3 class="highlight">04 — Regra 1 para 3</h3>
+                    <p>
+                        Você produz menos esforço e gera mais presença.
+                    </p>
+                </div>
+            </div>
+
+            <!-- BLOCO 5 -->
+            <div style="display:flex; flex-wrap:wrap; align-items:center; gap:40px;">
+                <div style="flex:1; min-width:280px;">
+                    <h3 class="highlight">05 — Sprint 60'</h3>
+                    <p>
+                        Execução cronometrada.
+                        60 minutos reais.
+                        7 conteúdos estruturados.
+                    </p>
+                </div>
+                <div style="flex:1; min-width:280px; border-left:3px solid #00ffc3; padding-left:30px;">
+                    <p>
+                        Planejamento concentrado.
+                        Semana inteira organizada.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- BÔNUS - PAINEL IA -->
+<section class="section">
+    <div class="container">
+        <div style="
+            background: linear-gradient(145deg, rgba(0,255,200,0.08), rgba(0,140,255,0.08));
+            border: 1px solid rgba(0,255,200,0.2);
+            padding: 60px;
+            border-radius: 20px;
+        ">
+            <h2 style="text-align:center; margin-bottom:50px;">
+                Bônus Oficial
+            </h2>
+
+            <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:40px;">
+
+                <div>
+                    <h3 class="highlight">Pack de 30 Prompts</h3>
+                    <p>
+                        Prompts estratégicos para gerar ideias profundas,
+                        variações e roteiros sem respostas genéricas.
+                    </p>
+                </div>
+
+                <div>
+                    <h3 class="highlight">Checklist Sprint 60'</h3>
+                    <p>
+                        Documento operacional para executar
+                        o método com precisão.
+                    </p>
+                </div>
+
+                <div>
+                    <h3 class="highlight">10 Scripts de Reels</h3>
+                    <p>
+                        Modelos estruturados com foco em retenção
+                        e conversão.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- PARA QUEM É - FORMATO LISTA ESTRATÉGICA -->
+<section class="section">
+    <div class="container">
+        <h2 style="margin-bottom:40px;">Para quem o Sistema foi projetado</h2>
+
+        <div style="display:flex; flex-direction:column; gap:30px; max-width:700px;">
+
+            <div style="border-left:3px solid #00ffc3; padding-left:25px;">
+                <h3>Criadores Iniciantes</h3>
+                <p>Querem começar estruturado e evitar meses de tentativa e erro.</p>
+            </div>
+
+            <div style="border-left:3px solid #008cff; padding-left:25px;">
+                <h3>Profissionais Sem Tempo</h3>
+                <p>Precisam transformar 1 hora disponível em produção real.</p>
+            </div>
+
+            <div style="border-left:3px solid #00ffc3; padding-left:25px;">
+                <h3>Quem Quer Crescer Online</h3>
+                <p>Busca consistência previsível e método replicável.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- SEÇÃO DE PREÇO -->
+<section class="section">
+    <div class="container" style="text-align:center; padding:120px 0;">
+
+        <h2 style="margin-bottom:20px;">Acesso Completo ao Sistema 60 Minutos</h2>
+        <p style="max-width:600px; margin:0 auto 50px;">
+            Método completo + Pack de 30 Prompts + Scripts + Checklist operacional.
+        </p>
+
+        <div style="
+            display:inline-block;
+            padding:60px 80px;
+            border-radius:25px;
+            background: linear-gradient(145deg, rgba(0,255,200,0.07), rgba(0,140,255,0.07));
+            border:1px solid rgba(0,255,200,0.25);
+            backdrop-filter: blur(10px);
+        ">
+
+            <p style="opacity:0.5; text-decoration:line-through; margin-bottom:10px;">
+                De R$97
+            </p>
+
+            <h1 style="font-size:64px; margin-bottom:10px;" class="highlight">
+                R$27
+            </h1>
+
+            <p style="margin-bottom:40px;">
+                Pagamento único. Acesso vitalício.
+            </p>
+
+            <a href="#" class="button-primary" style="font-size:20px; padding:20px 60px;">
+                Garantir Acesso Agora
+            </a>
+
+        </div>
+
+        <p style="margin-top:30px; opacity:0.6;">
+            Oferta de lançamento por tempo limitado.
+        </p>
+
+    </div>
+</section>
+
+<!-- BLOCO DE VALOR EMPILHADO -->
+<section class="section">
+    <div class="container" style="padding:100px 0;">
+
+        <h2 style="margin-bottom:60px;">O que você recebe ao entrar:</h2>
+
+        <div style="display:flex; flex-direction:column; gap:35px; max-width:700px;">
+
+            <div>
+                <h3 class="highlight">Sistema 60 Minutos</h3>
+                <p>Método estruturado passo a passo para produzir 7 conteúdos em 1 hora.</p>
+            </div>
+
+            <div>
+                <h3 class="highlight">Pack de 30 Prompts Estratégicos</h3>
+                <p>Comandos prontos para extrair profundidade real da IA.</p>
+            </div>
+
+            <div>
+                <h3 class="highlight">10 Scripts de Reels</h3>
+                <p>Modelos prontos com foco em retenção e conversão.</p>
+            </div>
+
+            <div>
+                <h3 class="highlight">Checklist Sprint 60'</h3>
+                <p>Documento prático para executar o método com precisão.</p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- GARANTIA -->
+<section class="section">
+    <div class="container" style="text-align:center; padding:100px 0; max-width:800px;">
+
+        <h2>Garantia Incondicional de 7 Dias</h2>
+
+        <p style="margin-top:30px;">
+            Se você aplicar o método e não conseguir organizar 7 conteúdos
+            em 1 hora, basta solicitar reembolso.
+            Simples. Sem perguntas.
+        </p>
+
+    </div>
+</section>
+
+<!-- FAQ COM ACORDEÃO -->
+<section class="section">
+    <div class="container" style="padding:120px 0; max-width:800px;">
+
+        <h2 style="text-align:center; margin-bottom:60px;">
+            Perguntas Frequentes
+        </h2>
+
+        <div class="faq-item">
+            <div class="faq-question">Preciso saber usar IA avançada?</div>
+            <div class="faq-answer">
+                Não. O método já inclui os prompts prontos e instruções claras.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">Funciona para qualquer nicho?</div>
+            <div class="faq-answer">
+                Sim. A estrutura é estratégica e adaptável a qualquer área.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">É só para Instagram?</div>
+            <div class="faq-answer">
+                Não. Pode ser aplicado em qualquer plataforma de conteúdo.
+            </div>
+        </div>
+
+
+        <div class="faq-item">
+    <div class="faq-question">O que exatamente eu recebo após a compra?</div>
+    <div class="faq-answer">
+        Você recebe acesso imediato ao eBook completo do Sistema 60 Minutos em formato digital (PDF),
+        incluindo o método passo a passo, o pack de 30 prompts,
+        os 10 prompts de reels e o Sprint 60'. 
+        Após a confirmação do pagamento, o download fica disponível na página de acesso enviada para o seu e-mail.
+    </div>
+</div>
+
+<div class="faq-item">
+    <div class="faq-question">E se eu tiver dúvidas após a compra?</div>
+    <div class="faq-answer">
+        Você pode entrar em contato diretamente pelo e-mail:
+        sistema60minutos@gmail.com
+        Respondemos o mais rápido possível em dias úteis.
+    </div>
+</div>
+
+
+
+    </div>
+</section>
+
+<!-- CTA FINAL -->
+<section style="padding:140px 20px; text-align:center;">
+    <div class="container">
+
+        <h2 style="font-size:42px; margin-bottom:25px;">
+            Estrutura elimina improviso.<br>
+            Método elimina desperdício de tempo.
+        </h2>
+
+        <a href="#" class="button-primary" style="font-size:22px; padding:22px 70px;">
+            Quero Produzir 7 Conteúdos em 1 Hora
+        </a>
+
+        <p style="margin-top:30px; opacity:0.5;">
+            Acesso imediato após a confirmação.
+        </p>
+
+    </div>
+</section>
+
+<!-- ESTILO FAQ -->
+<style>
+.faq-item {
+    border-bottom:1px solid rgba(255,255,255,0.1);
+    padding:20px 0;
+    cursor:pointer;
+}
+
+.faq-question {
+    font-weight:600;
+}
+
+.faq-answer {
+    max-height:0;
+    overflow:hidden;
+    transition:max-height 0.4s ease;
+    opacity:0.7;
+    margin-top:10px;
+}
+
+.faq-item.active .faq-answer {
+    max-height:200px;
+}
+</style>
+
+<script>
+document.querySelectorAll('.faq-item').forEach(item => {
+    item.addEventListener('click', () => {
+        item.classList.toggle('active');
+    });
+});
+</script>
+
+
+
+</body>
+</html>
